@@ -1,3 +1,46 @@
+<style>
+  .bg-panel {
+    fill: #161616;
+    stroke: #2c2c2c;
+    stroke-width: 2;
+  }
+  .dot-off {
+    fill: #262626;
+  }
+  .dot-dim {
+    fill: #555555;
+  }
+  .dot-on {
+    fill: #ffffff;
+    filter: url(#led-glow);
+    animation: glyphPulse 2.8s infinite ease-in-out;
+  }
+
+  /* Staggered wave animation across letters */
+  .l1 { animation-delay: 0.0s; }
+  .l2 { animation-delay: 0.2s; }
+  .l3 { animation-delay: 0.4s; }
+  .l4 { animation-delay: 0.6s; }
+  .l5 { animation-delay: 0.8s; }
+  .l6 { animation-delay: 1.0s; }
+  .l7 { animation-delay: 1.2s; }
+  .l8 { animation-delay: 1.4s; }
+
+  @keyframes glyphPulse {
+    0%, 100% {
+      opacity: 0.25;
+      transform: scale(0.92);
+    }
+    20%, 60% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    80% {
+      opacity: 0.4;
+    }
+  }
+</style>
+
 # 💫 About Me:
 Hi, I'm Sai Kumar 👋<br><br>I'm a Computer Science and Engineering student specializing in **Cybersecurity**, interested in building secure, reliable, and practical technology.<br><br>🔭 I'm currently working on<br>- Developing cybersecurity and software projects, including **LinkArmor** and **PDSW**.<br>- Exploring ways to improve security, reliability, and integration in software systems.<br><br>🤝 I'm looking to collaborate on<br>- Cybersecurity and secure software development projects.<br>- Threat detection, network security, and security research.<br>- Open-source projects where I can contribute, learn, and build with others.<br><br>🆘 I'm looking for help with<br>- Improving my skills in threat detection and security operations.<br>- Learning more about cloud security and practical cybersecurity research.<br>- Building and evaluating secure, production-ready applications.<br><br>🌱 I'm currently learning<br>- Network security and security operations.<br>- Cloud security and threat detection.<br>- TypeScript and SDK connector integration.<br>- Secure software development practices.<br><br>💼 Experience<br>- **SOC Engineer Intern — CyArt Tech** *(June–October 2026)*  <br>  Worked on SDK connector integration using TypeScript, gaining practical experience with software integrations, testing, and problem-solving.<br><br>- **Cybersecurity Internship Experience**  <br>  Gained practical exposure to web application security testing and vulnerability assessment.<br><br>🚀 Projects<br>- **LinkArmor** — A phishing-detection and security-analysis platform that uses threat-intelligence services to assess suspicious links.<br>- **PDSW** — A privacy-preserving public distribution system framework focused on access control, record integrity, and anomaly detection.<br>- **AgriPredict** — A crop advisory project exploring machine-learning-based recommendations for agricultural use cases.<br><br>📜 Certification<br>- **Certified Network Security Fundamentals (CNSF)** — Red Team Leaders, November 2026.<br><br>💬 Ask me about<br>Cybersecurity, network security, TypeScript, SDK connector integration, or the projects I'm building.<br><br>⚡ Fun fact<br>I enjoy exploring how security and software engineering come together to solve real-world problems.<br><br>📫 Connect with me<br>- [LinkedIn](https://www.linkedin.com/in/sai-kumar-dungala-393538289)<br>- [GitHub](https://github.com/saidurga144)<br>- [Portfolio](https://saikumar-dungala.netlify.app)
 
