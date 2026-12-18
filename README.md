@@ -17,15 +17,20 @@
 
 <div align="center">
 
+<img src="assets/name.svg" alt="Dungala Sai Kumar" width="100%"/>
+
 ### Cybersecurity Enthusiast | Software Developer | Technology Explorer
 
 Building secure, reliable, and practical solutions through technology.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saikumardungala.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-kumar-dungala-393538289)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saikumard144.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saikumard144)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saidurga144)
 
 </div>
+
+
+
 
 ---
 
