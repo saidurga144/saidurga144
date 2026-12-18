@@ -34,7 +34,7 @@ Building secure, reliable, and practical solutions through technology.
 
 ---
 
-## 💫 About Me
+## ◈ About Me
 
 I'm a Computer Science and Engineering student specializing in **Cybersecurity**, interested in building secure, reliable, and practical technology.
 
@@ -47,7 +47,7 @@ I'm a Computer Science and Engineering student specializing in **Cybersecurity**
 
 ---
 
-## 💼 Experience
+## ⌘ Experience
 
 **SOC Engineer Intern | CyArt Tech**  
 *June 2026 – October 2026*
@@ -62,7 +62,7 @@ I'm a Computer Science and Engineering student specializing in **Cybersecurity**
 
 ---
 
-## 🚀 Featured Projects
+## ⬡ Featured Projects
 
 | Project | Description |
 |---|---|
@@ -72,13 +72,13 @@ I'm a Computer Science and Engineering student specializing in **Cybersecurity**
 
 ---
 
-## 🏆 Certifications
+## ✧ Certifications
 
 - 🎓 **Certified Network Security Fundamentals (CNSF)** — Red Team Leaders, November 2026.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## ⛭ Tech Stack & Tools
 
 <div align="center">
 
@@ -102,7 +102,7 @@ I'm a Computer Science and Engineering student specializing in **Cybersecurity**
 
 ---
 
-## 📊 GitHub Statistics
+## ⌁ GitHub Statistics
 
 <div align="center">
 
@@ -116,7 +116,7 @@ I'm a Computer Science and Engineering student specializing in **Cybersecurity**
 
 ---
 
-## 🌐 Connect With Me
+## ⟁ Connect With Me
 
 <div align="center">
 
