@@ -246,7 +246,7 @@ I'm a Computer Science and Engineering student specializing in **Cybersecurity**
 
 💻 **GitHub:** [saidurga144](https://github.com/saidurga144)
 
-🌐 **Portfolio:** [Visit Portfolio](https://saikumardungala.netlify.app)
+🌐 **Portfolio:** [Visit Portfolio](https://saikumard144.netlify.app)
 
 </div>
 
