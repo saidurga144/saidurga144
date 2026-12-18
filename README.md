@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img src="assets/name.svg" alt="Dungala Sai Kumar" width="100%"/>
+
 
 ### Cybersecurity Enthusiast | Software Developer | Technology Explorer
 
