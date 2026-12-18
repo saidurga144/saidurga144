@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Sai Kumar Dungala
+<img src="assets/name.svg" alt="Sai Kumar Dungala" width="100%" />
 
 ### Cybersecurity Enthusiast | Software Developer | Technology Explorer
 
@@ -119,4 +119,3 @@ I'm a Computer Science and Engineering student specializing in **Cybersecurity**
 ![Profile Views](https://komarev.com/ghpvc/?username=saidurga144&style=for-the-badge&color=blue)
 
 </div>
-```
